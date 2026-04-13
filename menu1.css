@@ -212,3 +212,15 @@
     margin-left: 20px;
 }
 
+.row {
+    display: flex;
+    justify-content: center; /* centraliza horizontal */
+    align-items: center;
+    padding: 40px 20px; /* respiro nas laterais */
+}
+
+.img-campus {
+    max-width: 100%;   /* nunca ultrapassa a tela */
+    height: auto;      /* mantém proporção */
+    border-radius: 10px; /* opcional, só estética */
+}
