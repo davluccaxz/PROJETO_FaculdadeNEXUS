@@ -22,18 +22,19 @@
 
 <body style="background-color: #F8F9FB;" data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100"
     tabindex="0">
-    <nav class="navbar navbar-expand-lg fixed-top"
-        style="background-color: #0b1f3b; font-family: Montserrat; color: #fbf6f3; font-size: 15px;"
-        data-bs-theme="dark">
-        <div class="container-fluid">
-            <nav class="navbar">
-                <div class="container">
-                    <a class="navbar-brand" href="menu_nexus.html">
-                        <img src="NEXUS.png" height="50px">
-                    </a>
-                </div>
-            </nav>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark" id="barra-navegacao">
+        <div class="container p-0">
+            <a class="navbar-brand" href="index.html">
+                <img src="NEXUS.png" class="icone-nexus">
+            </a>
+
+            <button class="navbar-toggler nav-respon ms-auto" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarToggleExternalContent">
                 <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
 
                     <li class="nav-item dropdown">
@@ -52,9 +53,7 @@
                     </li>
 
                     <li class="nav-item dropdown">
-                        <a class="nav-link" href="cursos_nexus.html">
-                            Cursos
-                        </a>
+                        <a class="nav-link" href="cursos_nexus.html">Cursos</a>
                     </li>
 
                     <li class="nav-item">
@@ -62,15 +61,16 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#Inovação">Consulte Valores</a>
+                        <a class="nav-link" href="#Inovação">Consute Valores</a>
                     </li>
+
 
                     <li class="nav-item">
                         <a class="nav-link" href="#campus">CAMPUS</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#informações">+Informações</a>
+                        <a class="nav-link" href="#informações">+ Informações</a>
                     </li>
 
                 </ul>
@@ -82,14 +82,15 @@
                         Sign up
                     </button></a>
             </div>
+
         </div>
     </nav>
 
     <div class="container-fluid p-0">
-        <div class="row inicial">
+        <div class="row inicial minha-row">
             <div class="col-md-1 col-lg"></div>
 
-            <div class="col-sm-12 col-md-10 col-lg-11">
+            <div class="col-md-10 col-lg-11" id="carousel-nexus">
                 <div id="carouselExampleFade" class="carousel slide carousel-fade carousel-espaço"
                     data-bs-ride="carousel" data-bs-interval="10000" data-bs-pause="false">
                     <div class="carousel-inner">
@@ -123,13 +124,14 @@
     </div>
 
 
-    <div class="section1 azul-navy" id="NEXUS">
-        <div class="row align-items-center nexus-text">
+    <div class="section1 azul-navy nexus-text" id="NEXUS">
+        <div class="row align-items-center ">
             <div class="col-1"></div>
-            <div class="col-sm-12 col-md-5 col-lg-5">
-                <div class="container text-justify text-center"
+            <div class="col-md-5 col-lg-5">
+                <div class="container text-justify text-center texto-nexus"
                     style="margin-bottom: 5px; margin-top: 25px; max-width: 550px;">
-                    <h3 style="color: #F8F9FB; font-family: Montserrat;"><i><b>A Faculdade NEXUS de Tecnologia</b></i>
+                    <h3 class="Titulo-nexus" style="color: #F8F9FB; font-family: Montserrat;"><i><b>A Faculdade NEXUS de
+                                Tecnologia</b></i>
                         </h1>
                         <p class="lead p" style="font-family: Montserrat; text-align: justify; color: #F8F9FB;">
                             A Faculdade NEXUS de Tecnologia (FaNET) é uma instituição focada na formação de
@@ -148,34 +150,44 @@
             </div>
 
             <div class="col-5 students" style="margin-top: -170px;">
-                <img src="estudantes.png" height="725px">
+                <img src="estudantes.png" class="img-students">
             </div>
             <div class="col"></div>
 
         </div>
     </div>
 
+    <div class="section1 azul-navy mobile-nexus" id="NEXUS">
+        <div class="align-items-center ">
+                <div class="container text-justify align-items-center texto-nexus"
+                    style="margin-bottom: 5px; margin-top: 25px; max-width: 550px;">
+                
+                    <h3 class="Titulo-nexus text-center" style="color: #F8F9FB; font-family: Montserrat;">
+                        <i><b>A Faculdade NEXUS de Tecnologia</b></i>
+                    </h3>
+                    
+                    <img src="estudantes.png" class="img-students">
+                    
+                    <p class="lead p" style="font-family: Montserrat; text-align: justify; color: #F8F9FB;">
+                            A Faculdade NEXUS de Tecnologia (FaNET) é uma instituição focada na formação de
+                            profissionais
+                            preparados para o futuro. Integrando tecnologia a todos os cursos, independentemente da
+                            área,
+                            oferecemos uma qualificação atual, prática e alinhada às exigências do mercado. Nosso
+                            objetivo é
+                            desenvolver alunos com visão estratégica, domínio tecnológico e capacidade de inovação,
+                            tornando-os
+                            aptos a atuar em um cenário cada vez mais digital e competitivo. Na FaNET, você não apenas
+                            acompanha
+                            as transformações, <b>você se prepara para liderá-las.</b>
+                    </p>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
+                </div>
+            </div>
 
-            const elementos = document.querySelectorAll("#NEXUS .nexus-text, #NEXUS .students");
+        </div>
+    </div>
 
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("show");
-                    } else {
-                        entry.target.classList.remove("show");
-                    }
-                });
-            }, {
-                threshold: 0.3
-            });
-
-            elementos.forEach(el => observer.observe(el));
-        });
-    </script>
 
 
     <div class="section2 cinza" id="Inovação">
@@ -205,7 +217,7 @@
                 <div class="col justify-content-center">
                     <label class="ENEM" style="color: #C6A75E; margin-top: 25px; font-family: 'Montserrat';"
                         for="NOTA_ENEM" id="">
-                        Nota do ENEM
+                        <b>NOTA DO ENEM</b>
                     </label>
 
                     <input type="number" value="0" class="form-control form-control-sm ENEM mb-2" id="NOTA_ENEM">
@@ -232,86 +244,86 @@
         </div>
     </div>
 
+
     <div class="branco" id="informações">
-    <footer class="text-center text-lg-start bg-body-tertiary text-muted">
-    <section class="informações">
-    <div class="container text-center text-md-start mt-5">
-        <div class="row mt-3">
+        <footer class="text-center text-lg-start bg-body-tertiary text-muted">
+            <section class="informações">
+                <div class="container text-center text-md-start mt-5">
+                    <div class="row mt-3">
 
-            <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
-                <h6 class="text-uppercase fw-bold mb-4">
-                    Formas de Entrada
-                </h6>
-                <p>
-                    <a href="#!" class="text-reset">ENEM/Vestibular</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Rematrícula</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Nova Graduação</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Bolsas e Financiamento</a>
-                </p>
-            </div>
+                        <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                Formas de Entrada
+                            </h6>
+                            <p>
+                                <a href="#!" class="text-reset">ENEM/Vestibular</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Rematrícula</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Nova Graduação</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Bolsas e Financiamento</a>
+                            </p>
+                        </div>
 
-            <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
-                <h6 class="text-uppercase fw-bold mb-4">
-                    NEXUS
-                </h6>
-                <p>
-                    <a href="#!" class="text-reset">Institucional</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Estrutura</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Docentes</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Nossa História</a>
-                </p>
-            </div>
-            
-            <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
-                <h6 class="text-uppercase fw-bold mb-4">
-                    Inovação
-                </h6>
-                <p>
-                    <a href="#!" class="text-reset">Cidades Inteligentes</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Inteligência Artificial</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Software House</a>
-                </p>
-                <p>
-                    <a href="#!" class="text-reset">Industria 4.0</a>
-                </p>
-            </div>
+                        <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                NEXUS
+                            </h6>
+                            <p>
+                                <a href="#!" class="text-reset">Institucional</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Estrutura</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Docentes</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Nossa História</a>
+                            </p>
+                        </div>
 
-            <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
-                <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
-                <p>Tatuí, SP 10012, BR</p>
-                <p>faculdade@nexus.com</p>
-                <p>(15) 99825-0033</p>
-                <p>(15) 99721-5905</p>
-            </div>
+                        <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                Inovação
+                            </h6>
+                            <p>
+                                <a href="#!" class="text-reset">Cidades Inteligentes</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Inteligência Artificial</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Software House</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Industria 4.0</a>
+                            </p>
+                        </div>
 
-        </div>
+                        <div class="col-6 col-sm-10 col-md-3 col-lg-3 mx-auto mb-4">
+                            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                            <p>Tatuí, SP 10012, BR</p>
+                            <p>faculdade@nexus.com</p>
+                            <p>(15) 99825-0033</p>
+                            <p>(15) 99721-5905</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+                © 2026 Direitos Reservados
+            </div>
+        </footer>
     </div>
-</section>
-
-<div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
-    © 2026 Direitos Reservados
-</div>
-    </footer>
-</div>
 
 
-    
 </body>
 
 </html>
